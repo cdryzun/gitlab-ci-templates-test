@@ -1,0 +1,6 @@
+# Default variables for MVP test
+
+.default_vars:
+  BUILD_SHELL: "echo 'Default build shell'"
+  DOCKER_IMAGE_BUILD: "false"
+  UNIT_TEST_ENABLE: "false"

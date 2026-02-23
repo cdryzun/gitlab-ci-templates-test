@@ -1,0 +1,8 @@
+# GitLab CI test configuration
+# This file includes the MVP template via remote URL
+
+include:
+  - remote: 'https://raw.githubusercontent.com/cdryzun/gitlab-ci-templates-test/main/templates/main.yml'
+
+variables:
+  BUILD_SHELL: "echo 'Hello from gitlab-ci-templates-test!'"

@@ -1,0 +1,12 @@
+# MVP template for testing remote includes
+# This file includes other files via remote URLs
+
+include:
+  - remote: 'https://raw.githubusercontent.com/cdryzun/gitlab-ci-templates-test/main/vars/default.yml'
+  - remote: 'https://raw.githubusercontent.com/cdryzun/gitlab-ci-templates-test/main/jobs/build.yml'
+
+variables:
+  extends: .default_vars
+
+stages:
+  - build
